@@ -1,13 +1,13 @@
-# CodeAlpha_Network_Sniffer
+ CodeAlpha-Task1_Network_Sniffer
 
-## Overview
+ Overview
 This is Task 1 of my Cybersecurity Internship at CodeAlpha. It is a basic network sniffer built with Python and Scapy that captures and analyzes network packets.
 
-## Features
+ Features
 - Captures IP traffic
 - Identifies protocols (TCP, UDP, ICMP)
 - Displays source and destination IP addresses
 
-## Usage
+ Usage
 Run with administrative privileges:
 `python sniffer.py`
